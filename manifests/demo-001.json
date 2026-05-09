@@ -1,0 +1,19 @@
+{
+  "file_id": "demo-001",
+  "original_name": "test_upload.txt",
+  "original_size": 2200,
+  "encrypted_size": 2216,
+  "merkle_hash": "c157f4f49ee716092a9d32e18e2bf433a79f6ac25226f54d3b4674d4becdae26",
+  "nonce_b64": "KBW-L25MSGFK3jSJa2xgkzVmNfF8uENj",
+  "shard_map": {
+    "0": "http://localhost:8001",
+    "1": "http://localhost:8002",
+    "2": "http://localhost:8003"
+  },
+  "shard_hashes": {
+    "0": "f664ef726b41d6d074fbe47c30d2babc5f6e3dbf47fbc9243aecba62be44bfc2",
+    "1": "09cfccafbda5ce19421c58476d32bf9731d2c4e890e2f29e382d1866fff2c4e3",
+    "2": "913327e30cf56e8f1be3c1203b54de8cdb66df2d35e3beb2d40eaaca874e3cb2"
+  },
+  "uploaded_at": 1778327452.305863
+}

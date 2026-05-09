@@ -1,0 +1,10 @@
+PyNaCl
+PyJWT
+fastapi
+uvicorn
+httpx
+pydantic
+pytest
+streamlit
+plotly
+pandas
